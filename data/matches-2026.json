@@ -2985,6 +2985,71 @@
       "winner": "Liam",
       "winnerId": "liam",
       "notes": "Mark and Ollie both recorded second; Jake and Jo both recorded third."
+    },
+    {
+      "id": "2026-11-01-001",
+      "sessionId": "session-2026-11-01-001",
+      "date": "2026-11-01",
+      "players": [
+        {
+          "playerId": "liam",
+          "name": "Liam",
+          "deckId": "zombieland"
+        },
+        {
+          "playerId": "ollie",
+          "name": "Ollie",
+          "deckId": "hostage-taker"
+        },
+        {
+          "playerId": "mark",
+          "name": "Mark",
+          "deckId": "aerid-konstrari"
+        },
+        {
+          "playerId": "jo",
+          "name": "Jo",
+          "deckId": "peace-offering"
+        }
+      ],
+      "winner": "Mark",
+      "winnerId": "mark",
+      "notes": "Recorded as DK fourth, Edea second, Aeris first, Bumble third. 'Aeris' interpreted as existing Aerid Konstrari deck."
+    },
+    {
+      "id": "2026-11-01-002",
+      "sessionId": "session-2026-11-01-001",
+      "date": "2026-11-01",
+      "players": [
+        {
+          "playerId": "liam",
+          "name": "Liam",
+          "deckId": "big-sues"
+        },
+        {
+          "playerId": "jake",
+          "name": "Jake",
+          "deckId": "ketrappa-the-rappa-the-papa"
+        },
+        {
+          "playerId": "ollie",
+          "name": "Ollie",
+          "deckId": "eldrazi-incursion"
+        },
+        {
+          "playerId": "mark",
+          "name": "Mark",
+          "deckId": "necron-dynasties"
+        },
+        {
+          "playerId": "jo",
+          "name": "Jo",
+          "deckId": "squirrelled-away"
+        }
+      ],
+      "winner": "Jake",
+      "winnerId": "jake",
+      "notes": "All non-winners eliminated simultaneously; tied for second."
     }
   ]
 }
