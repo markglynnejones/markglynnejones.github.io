@@ -12,31 +12,43 @@
           "playerId": "mark",
           "name": "Mark",
           "deckName": "The Necrobloom",
-          "commanders": ["The Necrobloom"]
+          "commanders": [
+            "The Necrobloom"
+          ]
         },
         {
           "playerId": "jo",
           "name": "Jo",
           "deckName": "Skoa, Dreamtide Whale",
-          "commanders": ["Skoa, Dreamtide Whale"]
+          "commanders": [
+            "Skoa, Dreamtide Whale"
+          ]
         },
         {
           "playerId": "jake",
           "name": "Jake",
           "deckName": "Breya, Etherium Shaper",
-          "commanders": ["Breya, Etherium Shaper"]
+          "commanders": [
+            "Breya, Etherium Shaper"
+          ]
         },
         {
           "playerId": "liam",
           "name": "Liam",
           "deckName": "Jyoti and Genku",
-          "commanders": ["Jyoti, Moag Ancient", "Genku, Future Shaper"]
+          "commanders": [
+            "Jyoti, Moag Ancient",
+            "Genku, Future Shaper"
+          ]
         },
         {
           "playerId": "ollie",
           "name": "Ollie",
           "deckName": "White Orchid Phantom and K'rrik",
-          "commanders": ["White Orchid Phantom", "K'rrik, Son of Yawgmoth"]
+          "commanders": [
+            "White Orchid Phantom",
+            "K'rrik, Son of Yawgmoth"
+          ]
         }
       ],
       "winner": "Jake",
@@ -53,31 +65,45 @@
           "playerId": "mark",
           "name": "Mark",
           "deckName": "Ral, Monsoon Mage",
-          "commanders": ["Ral, Monsoon Mage"]
+          "commanders": [
+            "Ral, Monsoon Mage"
+          ]
         },
         {
           "playerId": "jo",
           "name": "Jo",
           "deckName": "Springheart Nantuko and Kudo",
-          "commanders": ["Springheart Nantuko", "Kudo, King Among Bears"]
+          "commanders": [
+            "Springheart Nantuko",
+            "Kudo, King Among Bears"
+          ]
         },
         {
           "playerId": "jake",
           "name": "Jake",
           "deckName": "Nadu and Pastiche Frog",
-          "commanders": ["Nadu, Winged Wisdom", "Pastiche Frog"]
+          "commanders": [
+            "Nadu, Winged Wisdom",
+            "Pastiche Frog"
+          ]
         },
         {
           "playerId": "liam",
           "name": "Liam",
           "deckName": "Laelia and Coram",
-          "commanders": ["Laelia, the Blade Reforged", "Coram, the Undertaker"]
+          "commanders": [
+            "Laelia, the Blade Reforged",
+            "Coram, the Undertaker"
+          ]
         },
         {
           "playerId": "ollie",
           "name": "Ollie",
           "deckName": "Wight of the Reliquary and Skoa",
-          "commanders": ["Wight of the Reliquary", "Skoa, Embermage"]
+          "commanders": [
+            "Wight of the Reliquary",
+            "Skoa, Embermage"
+          ]
         }
       ],
       "winner": "Mark",
@@ -94,19 +120,28 @@
           "playerId": "jake",
           "name": "Jake",
           "deckName": "Rakdos and Izoni",
-          "commanders": ["Rakdos, Patron of Chaos", "Izoni, Center of the Web"]
+          "commanders": [
+            "Rakdos, Patron of Chaos",
+            "Izoni, Center of the Web"
+          ]
         },
         {
           "playerId": "ollie",
           "name": "Ollie",
           "deckName": "Trostani and Homicide Investigator",
-          "commanders": ["Trostani, Three Whispers", "Homicide Investigator"]
+          "commanders": [
+            "Trostani, Three Whispers",
+            "Homicide Investigator"
+          ]
         },
         {
           "playerId": "mark",
           "name": "Mark",
           "deckName": "Kellan and Unyielding Gatekeeper",
-          "commanders": ["Kellan, Inquisitive Prodigy", "Unyielding Gatekeeper"]
+          "commanders": [
+            "Kellan, Inquisitive Prodigy",
+            "Unyielding Gatekeeper"
+          ]
         }
       ],
       "winner": "Jake",
@@ -123,19 +158,28 @@
           "playerId": "jake",
           "name": "Jake",
           "deckName": "Kambal and Geralf",
-          "commanders": ["Kambal, Profiteering Mayor", "Geralf, the Fleshwright"]
+          "commanders": [
+            "Kambal, Profiteering Mayor",
+            "Geralf, the Fleshwright"
+          ]
         },
         {
           "playerId": "mark",
           "name": "Mark",
           "deckName": "Baron and Seraphic Steed",
-          "commanders": ["Baron Bertram Graywater", "Seraphic Steed"]
+          "commanders": [
+            "Baron Bertram Graywater",
+            "Seraphic Steed"
+          ]
         },
         {
           "playerId": "ollie",
           "name": "Ollie",
           "deckName": "Jolene and Oltec Matterweaver",
-          "commanders": ["Jolene, Plundering Pugilist", "Oltec Matterweaver"]
+          "commanders": [
+            "Jolene, Plundering Pugilist",
+            "Oltec Matterweaver"
+          ]
         }
       ],
       "winner": "Jake",
@@ -152,19 +196,28 @@
           "playerId": "jake",
           "name": "Jake",
           "deckName": "Bruse Tarl and Miriam",
-          "commanders": ["Bruse Tarl, Roving Rancher", "Miriam, Herd Whisperer"]
+          "commanders": [
+            "Bruse Tarl, Roving Rancher",
+            "Miriam, Herd Whisperer"
+          ]
         },
         {
           "playerId": "mark",
           "name": "Mark",
           "deckName": "Malcolm and Doc Aurlock",
-          "commanders": ["Malcolm, the Eyes", "Doc Aurlock, Grizzled Genius"]
+          "commanders": [
+            "Malcolm, the Eyes",
+            "Doc Aurlock, Grizzled Genius"
+          ]
         },
         {
           "playerId": "ollie",
           "name": "Ollie",
           "deckName": "Slickshot and Kraum",
-          "commanders": ["Slickshot Show-Off", "Kraum, Violent Cacophony"]
+          "commanders": [
+            "Slickshot Show-Off",
+            "Kraum, Violent Cacophony"
+          ]
         }
       ],
       "winner": "Mark",
@@ -181,31 +234,43 @@
           "playerId": "mark",
           "name": "Mark",
           "deckName": "Ares, The Serpent Society",
-          "commanders": ["Ares, The Serpent Society"]
+          "commanders": [
+            "Ares, The Serpent Society"
+          ]
         },
         {
           "playerId": "ollie",
           "name": "Ollie",
           "deckName": "Madame Hydra, Leader Super Genius",
-          "commanders": ["Madame Hydra, Leader Super Genius"]
+          "commanders": [
+            "Madame Hydra, Leader Super Genius"
+          ]
         },
         {
           "playerId": "jake",
           "name": "Jake",
           "deckName": "Super Skrull",
-          "commanders": ["Super Skrull"]
+          "commanders": [
+            "Super Skrull"
+          ]
         },
         {
           "playerId": "jo",
           "name": "Jo",
           "deckName": "Ares and Ultron",
-          "commanders": ["Ares, God of War", "Ultron, Artificial Malevolence"]
+          "commanders": [
+            "Ares, God of War",
+            "Ultron, Artificial Malevolence"
+          ]
         },
         {
           "playerId": "liam",
           "name": "Liam",
           "deckName": "Ant-Man and Taskmaster",
-          "commanders": ["Ant-Man, Colony Commander", "Taskmaster, Mercenary Mimic"]
+          "commanders": [
+            "Ant-Man, Colony Commander",
+            "Taskmaster, Mercenary Mimic"
+          ]
         }
       ],
       "winner": "Ollie",
@@ -222,35 +287,106 @@
           "playerId": "mark",
           "name": "Mark",
           "deckName": "Thor Odinson and The Mighty Thor",
-          "commanders": ["Thor Odinson", "The Mighty Thor, Jane Foster"]
+          "commanders": [
+            "Thor Odinson",
+            "The Mighty Thor, Jane Foster"
+          ]
         },
         {
           "playerId": "ollie",
           "name": "Ollie",
           "deckName": "Black Panther and Photon",
-          "commanders": ["Black Panther, Vanguard", "Photon, Living Light"]
+          "commanders": [
+            "Black Panther, Vanguard",
+            "Photon, Living Light"
+          ]
         },
         {
           "playerId": "jake",
           "name": "Jake",
           "deckName": "King T'Challa and Human Torch",
-          "commanders": ["King T'Challa", "Human Torch, Johnny Storm"]
+          "commanders": [
+            "King T'Challa",
+            "Human Torch, Johnny Storm"
+          ]
         },
         {
           "playerId": "jo",
           "name": "Jo",
           "deckName": "Thor and Loki",
-          "commanders": ["Thor, God of Thunder", "Loki, God of Mischief"]
+          "commanders": [
+            "Thor, God of Thunder",
+            "Loki, God of Mischief"
+          ]
         },
         {
           "playerId": "liam",
           "name": "Liam",
           "deckName": "Hawkeye and War Machine",
-          "commanders": ["Hawkeye, Young Avenger", "War Machine, Legacy of Iron"]
+          "commanders": [
+            "Hawkeye, Young Avenger",
+            "War Machine, Legacy of Iron"
+          ]
         }
       ],
       "winner": "Jake",
       "winnerId": "jake"
+    },
+    {
+      "id": "special-2026-11-01-001",
+      "date": "2026-11-01",
+      "event": "Mystery Booster draft decks",
+      "format": "mystery-booster-draft",
+      "notes": "Five-player Mystery Booster draft with paired commanders. Liam won. Player numbers describe seating or turn order, not finishing positions; no other placements supplied.",
+      "players": [
+        {
+          "playerId": "liam",
+          "name": "Liam",
+          "deckName": "Tetsuko Umezawa and Shroofus Sproutsire",
+          "commanders": [
+            "Tetsuko Umezawa, Fugitive",
+            "Shroofus Sproutsire"
+          ]
+        },
+        {
+          "playerId": "jake",
+          "name": "Jake",
+          "deckName": "Kenrith and Sygg",
+          "commanders": [
+            "Kenrith, the Returned King",
+            "Sygg, River Cutthroat"
+          ]
+        },
+        {
+          "playerId": "ollie",
+          "name": "Ollie",
+          "deckName": "Momir Vig and Olinda",
+          "commanders": [
+            "Momir Vig, Simic Visionary",
+            "Olinda, the Oblivious"
+          ]
+        },
+        {
+          "playerId": "mark",
+          "name": "Mark",
+          "deckName": "Istvan and Ashby",
+          "commanders": [
+            "Istvan, Butcher of Eln",
+            "Ashby's Enduring Bond"
+          ]
+        },
+        {
+          "playerId": "jo",
+          "name": "Jo",
+          "deckName": "Gluntch and Feroz",
+          "commanders": [
+            "Gluntch, the Bestower",
+            "Feroz, Ulgrotha's Warden"
+          ]
+        }
+      ],
+      "winner": "Liam",
+      "winnerId": "liam"
     }
   ]
 }
