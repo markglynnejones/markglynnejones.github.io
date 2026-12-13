@@ -3050,6 +3050,124 @@
       "winner": "Jake",
       "winnerId": "jake",
       "notes": "All non-winners eliminated simultaneously; tied for second."
+    },
+    {
+      "id": "2026-11-21-001",
+      "sessionId": "session-2026-11-21-001",
+      "date": "2026-11-21",
+      "players": [
+        {
+          "playerId": "liam",
+          "name": "Liam",
+          "deckId": "astarion"
+        },
+        {
+          "playerId": "mark",
+          "name": "Mark",
+          "deckId": "kuroki"
+        },
+        {
+          "playerId": "jake",
+          "name": "Jake",
+          "deckId": "saruman"
+        },
+        {
+          "playerId": "jo",
+          "name": "Jo",
+          "deckId": "fishes"
+        }
+      ],
+      "winner": "Liam",
+      "winnerId": "liam"
+    },
+    {
+      "id": "2026-11-21-002",
+      "sessionId": "session-2026-11-21-001",
+      "date": "2026-11-21",
+      "players": [
+        {
+          "playerId": "jake",
+          "name": "Jake",
+          "deckId": "ring-sting"
+        },
+        {
+          "playerId": "jo",
+          "name": "Jo",
+          "deckId": "swarmcocktail"
+        },
+        {
+          "playerId": "liam",
+          "name": "Liam",
+          "deckId": "cloni-macaroni"
+        },
+        {
+          "playerId": "mark",
+          "name": "Mark",
+          "deckId": "markeus-calgar"
+        }
+      ],
+      "winner": "Jo",
+      "winnerId": "jo"
+    },
+    {
+      "id": "2026-11-21-003",
+      "sessionId": "session-2026-11-21-001",
+      "date": "2026-11-21",
+      "players": [
+        {
+          "playerId": "jake",
+          "name": "Jake",
+          "deckId": "the-frog-is-loose"
+        },
+        {
+          "playerId": "jo",
+          "name": "Jo",
+          "deckId": "tricky-terrain"
+        },
+        {
+          "playerId": "liam",
+          "name": "Liam",
+          "deckId": "ring-sting"
+        },
+        {
+          "playerId": "mark",
+          "name": "Mark",
+          "deckId": "kuroki"
+        }
+      ],
+      "winner": "Jo",
+      "winnerId": "jo",
+      "notes": "Mark and Liam both recorded second; no third place supplied."
+    },
+    {
+      "id": "2026-11-21-004",
+      "sessionId": "session-2026-11-21-001",
+      "date": "2026-11-21",
+      "players": [
+        {
+          "playerId": "mark",
+          "name": "Mark",
+          "deckId": "quintorius"
+        },
+        {
+          "playerId": "jake",
+          "name": "Jake",
+          "deckId": "cloni-macaroni"
+        },
+        {
+          "playerId": "jo",
+          "name": "Jo",
+          "deckId": "peace-offering"
+        },
+        {
+          "playerId": "liam",
+          "name": "Liam",
+          "deckId": "kuroki"
+        }
+      ],
+      "winner": "Jake",
+      "winnerId": "jake",
+      "notes": "Mark and Liam lost simultaneously; tied for third."
     }
   ]
 }

@@ -697,6 +697,23 @@
         "aerid",
         "arried"
       ]
+    },
+    {
+      "id": "kuroki",
+      "name": "Kuroki",
+      "commander": "Kuroki, Thief of Talents",
+      "active": true,
+      "owner": "Mark"
+    },
+    {
+      "id": "astarion",
+      "name": "Astarion",
+      "commander": "Astarion, the Decadent",
+      "aliases": [
+        "ostarion"
+      ],
+      "active": true,
+      "owner": "Liam"
     }
   ]
 }
