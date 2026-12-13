@@ -387,6 +387,71 @@
       ],
       "winner": "Liam",
       "winnerId": "liam"
+    },
+    {
+      "id": "special-2026-12-13-001",
+      "date": "2026-12-13",
+      "event": "MBC2 – Mystery Booster Commander draft",
+      "format": "mystery-booster-draft",
+      "notes": "Five-player draft. Starting order: Jo (1st), Jake (2nd), Mark (3rd), Ollie (4th), Liam (5th). Finishing order: Jo, Liam, Jake, Mark, Ollie.",
+      "players": [
+        {
+          "playerId": "jo",
+          "name": "Jo",
+          "deckName": "Sash and Waistcoat and Svella",
+          "commanders": [
+            "Sash and Waistcoat, Unmen",
+            "Svella, Ice Shaper"
+          ],
+          "seat": 1,
+          "placement": 1
+        },
+        {
+          "playerId": "jake",
+          "name": "Jake",
+          "deckName": "Tresserhorns Lord, Returned",
+          "commanders": [
+            "Tresserhorns Lord, Returned"
+          ],
+          "seat": 2,
+          "placement": 3
+        },
+        {
+          "playerId": "mark",
+          "name": "Mark",
+          "deckName": "Kutzil and Yume",
+          "commanders": [
+            "Kutzil, Malamet Exemplar",
+            "Yume, Chronicler of Valor"
+          ],
+          "seat": 3,
+          "placement": 4
+        },
+        {
+          "playerId": "ollie",
+          "name": "Ollie",
+          "deckName": "Minsc & Boo and Momir Vig",
+          "commanders": [
+            "Minsc & Boo, Timeless Heroes",
+            "Momir Vig, Simic Visionary"
+          ],
+          "seat": 4,
+          "placement": 5
+        },
+        {
+          "playerId": "liam",
+          "name": "Liam",
+          "deckName": "Elas il-Kor and Worzel",
+          "commanders": [
+            "Elas il-Kor, Sadistic Pilgrim",
+            "Worzel the Protector"
+          ],
+          "seat": 5,
+          "placement": 2
+        }
+      ],
+      "winner": "Jo",
+      "winnerId": "jo"
     }
   ]
 }
