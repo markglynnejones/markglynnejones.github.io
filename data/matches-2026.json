@@ -3168,6 +3168,103 @@
       "winner": "Jake",
       "winnerId": "jake",
       "notes": "Mark and Liam lost simultaneously; tied for third."
+    },
+    {
+      "id": "2026-12-13-001",
+      "sessionId": "session-2026-12-13-001",
+      "date": "2026-12-13",
+      "players": [
+        {
+          "playerId": "jo",
+          "name": "Jo",
+          "deckId": "squirrelled-away"
+        },
+        {
+          "playerId": "liam",
+          "name": "Liam",
+          "deckId": "astarion"
+        },
+        {
+          "playerId": "mark",
+          "name": "Mark",
+          "deckId": "kuroki"
+        },
+        {
+          "playerId": "ollie",
+          "name": "Ollie",
+          "deckId": "sin"
+        }
+      ],
+      "winner": "Jo",
+      "winnerId": "jo"
+    },
+    {
+      "id": "2026-12-13-002",
+      "sessionId": "session-2026-12-13-001",
+      "date": "2026-12-13",
+      "players": [
+        {
+          "playerId": "jake",
+          "name": "Jake",
+          "deckId": "ring-sting"
+        },
+        {
+          "playerId": "jo",
+          "name": "Jo",
+          "deckId": "peace-offering"
+        },
+        {
+          "playerId": "liam",
+          "name": "Liam",
+          "deckId": "sin"
+        },
+        {
+          "playerId": "mark",
+          "name": "Mark",
+          "deckId": "quintorius"
+        },
+        {
+          "playerId": "ollie",
+          "name": "Ollie",
+          "deckId": "hostage-taker"
+        }
+      ],
+      "winner": "Mark",
+      "winnerId": "mark"
+    },
+    {
+      "id": "2026-12-13-003",
+      "sessionId": "session-2026-12-13-001",
+      "date": "2026-12-13",
+      "players": [
+        {
+          "playerId": "liam",
+          "name": "Liam",
+          "deckId": "big-sues"
+        },
+        {
+          "playerId": "mark",
+          "name": "Mark",
+          "deckId": "cloni-macaroni"
+        },
+        {
+          "playerId": "ollie",
+          "name": "Ollie",
+          "deckId": "revival-trance"
+        },
+        {
+          "playerId": "jake",
+          "name": "Jake",
+          "deckId": "ketrappa-the-rappa-the-papa"
+        },
+        {
+          "playerId": "jo",
+          "name": "Jo",
+          "deckId": "fishes"
+        }
+      ],
+      "winner": "Liam",
+      "winnerId": "liam"
     }
   ]
 }
